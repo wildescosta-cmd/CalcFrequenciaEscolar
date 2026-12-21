@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Frequência de alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="pagina">
+
+    <!-- =====================================================
+         ANÚNCIO — LATERAL ESQUERDA
+    ====================================================== -->
+    <aside class="ad-lateral ad-esquerda">
+        <div class="ad-box" id="adEsquerda1">
+            <span class="ad-rotulo">Publicidade</span>
+            <div class="ad-conteudo">
+                <strong>Anuncie aqui</strong>
+                <span>Espaço para anunciante</span>
+                <a href="mailto:SEU_EMAIL_AQUI">Fale conosco</a>
+            </div>
+        </div>
+        <div class="ad-box" id="adEsquerda2">
+            <span class="ad-rotulo">Publicidade</span>
+            <div class="ad-conteudo">
+                <strong>Anuncie aqui</strong>
+                <span>Espaço para anunciante</span>
+                <a href="mailto:SEU_EMAIL_AQUI">Fale conosco</a>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-- =====================================================
+         CARTÃO PRINCIPAL
+    ====================================================== -->
+    <main class="card">
+
+        <h2>
+            Verificador de Frequência Escolar
+            <br>
+            <small>© 2026. Todos os direitos reservados. Criado por <span id="pseudonimo">Estúdio Calc Escolar</span></small>
+        </h2>
+
+        <div class="layout">
+
+            <!-- COLUNA ESQUERDA -->
+            <div class="painel">
+
+                <h3>📝 Dados da Frequência</h3>
+
+                <div class="form-group">
+                    <label for="etapa">Etapa / Nível de Ensino:</label>
+                    <select id="etapa">
+                        <option value="Pré-Escolar (4 e 5 anos)">Pré-Escolar (4 e 5 anos) — Mínimo 60%</option>
+                        <option value="Ensino Fundamental (1º ao 9º ano)">Ensino Fundamental (1º ao 9º ano) — Mínimo 75%</option>
+                        <option value="Ensino Médio (1º ao 3º ano)">Ensino Médio (1º ao 3º ano) — Mínimo 75%</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="periodo">Período de Apuração:</label>
+                    <select id="periodo">
+                        <option value="1">Mensal (1 Mês)</option>
+                        <option value="2" selected>Bimestral (2 Meses)</option>
+                        <option value="3">Trimestral (3 Meses)</option>
+                    </select>
+                </div>
+
+                <div id="containerMeses"></div>
+
+                <button id="btnVerificar" type="button">🔎 Verificar Situação</button>
+
+                <div class="search-box">
+                    <label for="inputMotivo">🔍 Consultar Motivo / Código:</label>
+                    <input type="text" id="inputMotivo" placeholder="Digite o código ou nome do motivo...">
+                    <div id="resultadoBusca" class="search-result"></div>
+                </div>
+
+                <div class="pix-box">
+                    💚 <strong>Gostou da ferramenta?</strong>
+                    <br>
+                    Ela é gratuita. Se ajudou no seu trabalho, contribua com qualquer valor via Pix.
+                    <br>
+                    <div class="pix-chave" id="pixChave">SUA_CHAVE_PIX_AQUI</div>
+                    <button id="btnCopiarPix" class="pix-btn" type="button">📋 Copiar chave Pix</button>
+                </div>
+
+            </div>
+
+            <!-- COLUNA DIREITA — RESULTADO -->
+            <div class="painel resultado-painel">
+                <h3>📊 Resultado da Verificação</h3>
+                <div id="detalhesMeses"></div>
+            </div>
+
+        </div>
+
+        <p class="note">
+            Nenhum dado é salvo. Esta ferramenta realiza apenas cálculos de verificação.
+        </p>
+
+    </main>
+
+
+    <!-- =====================================================
+         ANÚNCIO — LATERAL DIREITA
+    ====================================================== -->
+    <aside class="ad-lateral ad-direita">
+        <div class="ad-box" id="adDireita1">
+            <span class="ad-rotulo">Publicidade</span>
+            <div class="ad-conteudo">
+                <strong>Anuncie aqui</strong>
+                <span>Espaço para anunciante</span>
+                <a href="mailto:SEU_EMAIL_AQUI">Fale conosco</a>
+            </div>
+        </div>
+        <div class="ad-box" id="adDireita2">
+            <span class="ad-rotulo">Publicidade</span>
+            <div class="ad-conteudo">
+                <strong>Anuncie aqui</strong>
+                <span>Espaço para anunciante</span>
+                <a href="mailto:SEU_EMAIL_AQUI">Fale conosco</a>
+            </div>
+        </div>
+    </aside>
+
+</div>
+
+
+<!-- MODAL -->
+<div id="modalAnuncio" class="modal">
+    <div class="modal-content">
+        <h3>📢 Patrocinador</h3>
+        <p>[Espaço do Anúncio / Vídeo / Oferta]</p>
+        <button id="btnFecharModal" class="close-btn" type="button">Continuar para o App</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

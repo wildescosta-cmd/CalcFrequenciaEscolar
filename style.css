@@ -1,0 +1,519 @@
+/* =========================================================
+   CONFIGURAÇÕES GERAIS
+========================================================= */
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #40E0D0;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+
+/* =========================================================
+   PÁGINA: ANÚNCIO | CARTÃO | ANÚNCIO
+========================================================= */
+
+.pagina {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1200px) 180px;
+    gap: 20px;
+    justify-content: center;
+    align-items: start;
+    max-width: 1640px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   CAIXAS DE ANÚNCIO (LATERAIS)
+========================================================= */
+
+.ad-lateral {
+    position: sticky;
+    top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ad-box {
+    background: #ffffff;
+    border: 2px dashed #cbd5e0;
+    border-radius: 14px;
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.ad-rotulo {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a0aec0;
+    text-align: center;
+    padding: 6px 0;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.ad-conteudo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    text-align: center;
+    color: #718096;
+    font-size: 0.95rem;
+}
+
+.ad-conteudo strong {
+    font-size: 1.15rem;
+    color: #1a2a3a;
+}
+
+.ad-conteudo a {
+    color: #c05621;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Imagens/banners colocados dentro da caixa se ajustam ao tamanho */
+.ad-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* =========================================================
+   CARTÃO PRINCIPAL
+========================================================= */
+
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    padding: 30px;
+}
+
+
+/* =========================================================
+   TÍTULO
+========================================================= */
+
+h2 {
+    color: #1a2a3a;
+    font-size: 2rem;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+h2 small {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.15rem;
+    font-weight: normal;
+}
+
+
+/* =========================================================
+   DIVISÃO EM DUAS PARTES
+========================================================= */
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.painel {
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.painel h3 {
+    font-size: 1.4rem;
+    color: #1a2a3a;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+
+/* =========================================================
+   CAMPOS
+========================================================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 8px;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 2px solid #cbd5e0;
+    border-radius: 10px;
+    font-size: 1.15rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+select:focus,
+input:focus {
+    border-color: #3182ce;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.12);
+}
+
+
+/* =========================================================
+   CAMPOS DOS MESES
+========================================================= */
+
+.mes-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #edf2f7;
+}
+
+.mes-col {
+    flex: 1;
+}
+
+.mes-col label {
+    font-size: 0.95rem;
+    color: #4a5568;
+}
+
+.mes-col input {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   BOTÃO
+========================================================= */
+
+button {
+    width: 100%;
+    padding: 17px;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #2b6cb0;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+
+/* =========================================================
+   PAINEL DE RESULTADO
+========================================================= */
+
+.resultado-painel {
+    min-height: 100%;
+}
+
+#detalhesMeses {
+    margin-top: 0;
+    min-height: 200px;
+}
+
+.resultado-vazio {
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #718096;
+    font-size: 1.2rem;
+    border: 2px dashed #cbd5e0;
+    border-radius: 12px;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+.resultado-vazio .icone {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   RESULTADO DE CADA MÊS
+========================================================= */
+
+.mes-card-result {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+    text-align: left;
+    border-left: 7px solid #cbd5e0;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.mes-card-result strong {
+    font-size: 1.2rem;
+}
+
+.mes-card-result.dentro {
+    border-left-color: #38a169;
+    background-color: #f0fff4;
+}
+
+.mes-card-result.fora {
+    border-left-color: #e53e3e;
+    background-color: #fff5f5;
+}
+
+
+/* =========================================================
+   EFEITO DE PISCAR
+========================================================= */
+
+@keyframes piscarResultado {
+    0%   { opacity: 1; }
+    25%  { opacity: 0; }
+    50%  { opacity: 1; }
+    75%  { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.resultado-piscando {
+    animation: piscarResultado 0.5s ease-in-out;
+}
+
+
+/* =========================================================
+   BUSCA DE MOTIVOS
+========================================================= */
+
+.search-box {
+    margin-top: 25px;
+    padding: 18px;
+    background-color: #edf2f7;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.search-box label {
+    font-size: 1.05rem;
+}
+
+.search-result {
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 1.05rem;
+    font-weight: bold;
+    text-align: center;
+    display: none;
+    line-height: 1.5;
+}
+
+.search-result.encontrado {
+    color: #2b6cb0;
+    border: 2px solid #3182ce;
+}
+
+.search-result.nao-encontrado {
+    color: #e53e3e;
+    border: 2px solid #e53e3e;
+}
+
+
+/* =========================================================
+   CONTRIBUIÇÃO POR PIX
+========================================================= */
+
+.pix-box {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f0fff4;
+    border: 1px dashed #38a169;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.pix-chave {
+    margin-top: 10px;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #c6f6d5;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #22543d;
+    word-break: break-all;
+}
+
+.pix-btn {
+    background-color: #38a169;
+    font-size: 1.05rem;
+    padding: 12px;
+}
+
+.pix-btn:hover {
+    background-color: #2f855a;
+}
+
+
+/* =========================================================
+   TEXTO INFORMATIVO
+========================================================= */
+
+.note {
+    font-size: 0.95rem;
+    color: #718096;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+.modal-content h3 {
+    font-size: 1.5rem;
+}
+
+.modal-content p {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+.close-btn {
+    background-color: #e53e3e;
+    margin-top: 15px;
+}
+
+
+/* =========================================================
+   TELAS MÉDIAS: anúncios saem das laterais
+   e ficam um acima e outro abaixo do cartão
+========================================================= */
+
+@media (max-width: 1500px) {
+
+    .pagina {
+        grid-template-columns: minmax(0, 1200px);
+    }
+
+    .ad-lateral {
+        position: static;
+    }
+
+    .ad-esquerda { order: 1; }
+    .card        { order: 2; }
+    .ad-direita  { order: 3; }
+
+    .ad-lateral {
+        flex-direction: row;
+    }
+
+    .ad-box {
+        flex: 1;
+        min-height: 110px;
+    }
+
+    .ad-conteudo {
+        padding: 10px;
+    }
+}
+
+
+/* =========================================================
+   CELULAR / TELAS PEQUENAS
+========================================================= */
+
+@media (max-width: 800px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .mes-row {
+        flex-direction: column;
+    }
+
+    .painel h3 {
+        font-size: 1.2rem;
+    }
+}
