@@ -14,9 +14,6 @@ const listaDeMotivos = {
 
 let contadorConsultas = 0;
 
-// Troque pela sua chave Pix (CPF, e-mail, telefone ou chave aleatória).
-const CHAVE_PIX = "SUA_CHAVE_PIX_AQUI";
-
 
 /* =========================================================
    MENSAGEM INICIAL DO PAINEL DE RESULTADO
@@ -140,11 +137,11 @@ function calcularFrequencia() {
                 <strong>${dentroDoLimiteMes ? '✅ Dentro do Limite' : '❌ Acima do Limite'}</strong>
                 <br><br>
 
-                • Frequência do Mês: <strong>${percentualMes}%</strong>
+- Frequência do Mês: <strong>${percentualMes}%</strong>
                 <br>
-                • Faltas: <strong>${faltas}</strong> de <strong>${dias}</strong> dias
+- Faltas: <strong>${faltas}</strong> de <strong>${dias}</strong> dias
                 <br>
-                • Máx. permitido: <strong>${maxFaltasMes}</strong>
+- Máx. permitido: <strong>${maxFaltasMes}</strong>
 
             </div>
         `;
@@ -215,39 +212,12 @@ function fecharAnuncio() {
 
 
 /* =========================================================
-   COPIAR CHAVE PIX
-========================================================= */
-
-function copiarPix() {
-
-    const botao = document.getElementById('btnCopiarPix');
-
-    const avisar = function (texto) {
-        botao.innerText = texto;
-        setTimeout(function () {
-            botao.innerText = '📋 Copiar chave Pix';
-        }, 2000);
-    };
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(CHAVE_PIX)
-            .then(function () { avisar('✅ Chave copiada!'); })
-            .catch(function () { avisar('Copie manualmente'); });
-    } else {
-        avisar('Copie manualmente');
-    }
-}
-
-
-/* =========================================================
    INICIALIZAÇÃO
 ========================================================= */
 
 document.getElementById('periodo').addEventListener('change', renderizarCamposMeses);
 document.getElementById('btnVerificar').addEventListener('click', calcularFrequencia);
 document.getElementById('inputMotivo').addEventListener('input', buscarMotivo);
-document.getElementById('pixChave').innerText = CHAVE_PIX;
-document.getElementById('btnCopiarPix').addEventListener('click', copiarPix);
 document.getElementById('btnFecharModal').addEventListener('click', fecharAnuncio);
 
 renderizarCamposMeses();
